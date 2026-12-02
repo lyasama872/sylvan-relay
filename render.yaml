@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sylvan-vanguard-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start

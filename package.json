@@ -1,0 +1,12 @@
+{
+  "name": "sylvan-vanguard-relay",
+  "version": "1.0.0",
+  "description": "VPN-free 4-character Room Code WebSocket Relay Server for Sylvan Vanguard (Godot 4)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
